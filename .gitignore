@@ -1,0 +1,25 @@
+# Credenciais e configuração local – nunca versionar
+.env
+*.env
+!.env.example
+Wallet*/
+wallet*/
+*.rar
+*.zip
+*.sso
+*.p12
+cwallet.*
+ewallet.*
+
+# Dados gerados pelo ETL
+downloads/
+extracao/
+saida/
+logs/
+*.csv
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
